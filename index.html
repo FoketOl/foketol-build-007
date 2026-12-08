@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hug Protocol Upgrade</title>
+<meta name="claude:search" content="Speelse FoketOl Industries release-note-pagina in software-changelog-stijl die een fysieke knuffel aanbiedt als upgrade van een eerdere virtuele knuffel. Donkere achtergrond, cyaan accent, bedrijfslogo bovenaan, changelog-lijst en een link naar een nummer als aanbevolen soundtrack. Werkt als digitale liefdesbrief of mini love-note-kaartje.">
+<style>
+  :root{
+    --bg:#161616;
+    --fg:#F2F2F2;
+    --muted:#9a9a9a;
+    --accent:#49d8de;
+    --card:#1f1f1f;
+    --border:#2c2c2c;
+    color-scheme: dark;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--fg);
+    font-family:'DejaVu Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    padding-block: max(32px, env(safe-area-inset-top, 0px)) 48px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    display:flex;
+    justify-content:center;
+  }
+  main{
+    width:100%;
+    max-width:560px;
+  }
+  header{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin-bottom:36px;
+  }
+  header img{
+    width:40px;
+    height:auto;
+    flex:none;
+  }
+  .wordmark{
+    display:flex;
+    flex-direction:column;
+    line-height:1;
+  }
+  .wordmark .main{
+    font-weight:700;
+    font-size:19px;
+    letter-spacing:0.14em;
+  }
+  .wordmark .sub{
+    font-weight:700;
+    font-size:10px;
+    letter-spacing:0.42em;
+    color:var(--accent);
+    margin-top:4px;
+  }
+  .eyebrow{
+    font-size:11px;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--accent);
+    margin:0 0 10px;
+  }
+  h1{
+    font-size:clamp(26px, 6vw, 34px);
+    line-height:1.15;
+    margin:0 0 20px;
+    text-wrap:balance;
+  }
+  .lead{
+    color:var(--fg);
+    font-size:16px;
+    line-height:1.65;
+    margin:0 0 28px;
+  }
+  .lead + .lead{ margin-top:-16px; }
+  .card{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:20px 22px;
+    margin-bottom:28px;
+  }
+  .card h2{
+    font-size:12px;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin:0 0 14px;
+  }
+  .card ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+  }
+  .card li{
+    display:flex;
+    justify-content:space-between;
+    gap:16px;
+    font-size:14px;
+    border-bottom:1px solid var(--border);
+    padding-bottom:10px;
+  }
+  .card li:last-child{ border-bottom:none; padding-bottom:0; }
+  .card li span:first-child{ color:var(--muted); }
+  .card li span:last-child{ text-align:right; }
+  .cta{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    text-decoration:none;
+    color:var(--bg);
+    background:var(--accent);
+    font-weight:700;
+    font-size:14px;
+    padding:14px 18px;
+    border-radius:10px;
+    margin-bottom:36px;
+  }
+  .cta small{
+    display:block;
+    font-weight:500;
+    font-size:11px;
+    opacity:0.75;
+    margin-top:2px;
+  }
+  footer{
+    color:var(--muted);
+    font-size:12px;
+    letter-spacing:0.04em;
+    border-top:1px solid var(--border);
+    padding-top:18px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="logo-accent.svg" alt="FoketOl Industries logo">
+    <div class="wordmark">
+      <span class="main">FOKETOL</span>
+      <span class="sub">INDUSTRIES</span>
+    </div>
+  </header>
+
+  <p class="eyebrow">Release note &middot; build 2026.12.08</p>
+  <h1>Physical Hug Protocol: nu beschikbaar</h1>
+
+  <p class="lead">De virtuele knuffel via Remote Desktop deed zijn werk, maar we botsten op een gekende limitatie: geen lagvrije ervaring, en de hardware blijft ergens toch gewoon afwezig.</p>
+  <p class="lead">Vandaar dit voorstel: heb je zin om die virtuele knuffel te upgraden naar de live versie? Via mijn armen deze keer, niet via remote desktop.</p>
+
+  <div class="card">
+    <h2>Wat is nieuw</h2>
+    <ul>
+      <li><span>Latency</span><span>0&nbsp;ms (voorheen afhankelijk van wifi)</span></li>
+      <li><span>Warmte</span><span>stijgt onder load, nog geen throttling waargenomen</span></li>
+      <li><span>Uptime</span><span>max 1u 's nachts</span></li>
+      <li><span>Bekende bug</span><span>missing-you-index blijft pieken na elke sessie</span></li>
+    </ul>
+  </div>
+
+  <footer>FoketOl Industries &middot; gebouwd voor &eacute;&eacute;n gebruiker. Jou.</footer>
+</main>
+</body>
+</html>
